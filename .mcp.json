@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "task-manager": {
+      "command": "C:\\Users\\v.buivydas\\Desktop\\claude-PT\\Claude-PT\\mcp-server\\.venv\\Scripts\\python.exe",
+      "args": ["mcp-server/server.py"],
+      "cwd": "C:\\Users\\v.buivydas\\Desktop\\claude-PT\\Claude-PT",
+      "env": {
+        "TASK_API_URL": "http://localhost:5120",
+        "TASK_API_KEY": "task-api-secret-key-2024"
+      }
+    }
+  }
+}
